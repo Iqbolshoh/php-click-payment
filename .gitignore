@@ -1,0 +1,12 @@
+# Callback logs
+logs/*.log
+*_log.txt
+
+# Local environment
+.env
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
